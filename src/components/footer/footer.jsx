@@ -1,10 +1,5 @@
 import React from "react";
-import {
-    FaFacebookF,
-    FaInstagram,
-    FaTwitter,
-    FaLinkedin,
-} from "react-icons/fa";
+
  
 import ContentWrapper from "../contentWrapper/ContentWrapper";
  
@@ -30,31 +25,7 @@ const Footer = () => {
                 MovieHub transcends being a mere website; it's a voyage into the enchanting realm of cinema. Whether you seek entertainment, inspiration, or the opportunity to relive iconic moments, MovieHub is your compass. Embark on this cinematic adventure today and allow the 
                 enchantment of movies to unfurl before your very eyes. Embrace the magic with MovieHub!
                 </div>
-                <div className="socialIcons">
-                    <span className="icon">
-                        <a href="https://www.facebook.com/profile.php?id=100032877660990" target="__blank">
-
-                        <FaFacebookF />
-                        </a>
-                    </span>
-                    <span className="icon">
-                        <a href="https://www.instagram.com/mr.amit_yes/" target="__blank">
-
-                        <FaInstagram />
-                        </a>
-                    </span>
-                    <span className="icon">
-                        <a href="https://twitter.com/AMITKUM64319061" target="__blank">
-                        <FaTwitter />
-                        </a>
-                    </span>
-                    <span className="icon">
-                        <a href="https://www.linkedin.com/in/amit-kumar-69535521a/" target="__blank">
-                        <FaLinkedin/>
-                        </a>
-                    
-                    </span>
-                </div>
+               
             </ContentWrapper>
         </footer>
     );
